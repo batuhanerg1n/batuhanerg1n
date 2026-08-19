@@ -20,7 +20,7 @@ Python & Computer Vision tarafında da uçtan uca sistemler kuruyorum.
 <a href="batuhanergin9a@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=batuhanerg1n&style=for-the-badge&color=0A66C2&label=Profil+Görüntüleme" alt="Profil görüntüleme"/>
+
 
 </div>
 
@@ -103,7 +103,7 @@ Yeni bir kurumsal proje üzerinde çalışıyorum. Yakında burada.
 
 ---
 
-## 🛠️ Teknoloji Yığınım
+##  Teknoloji Yığınım
 
 **Backend**
 
