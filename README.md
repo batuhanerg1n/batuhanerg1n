@@ -14,10 +14,10 @@
 Ölçeklenebilir kurumsal backend sistemleri tasarlıyorum. Odağım **C# / .NET Core** ekosistemi;
 Python & Computer Vision tarafında da uçtan uca sistemler kuruyorum.
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+<a href="https://www.linkedin.com/in/batuhan-ergin-7bb58124b/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="mailto:YOUR-EMAIL@example.com">
+<a href="batuhanergin9a@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <img src="https://komarev.com/ghpvc/?username=batuhanerg1n&style=for-the-badge&color=0A66C2&label=Profil+Görüntüleme" alt="Profil görüntüleme"/>
@@ -26,17 +26,17 @@ Python & Computer Vision tarafında da uçtan uca sistemler kuruyorum.
 
 ---
 
-## 👨‍💻 Hakkımda
+##  Hakkımda
 
-- 🎯 **Ana odak:** C#, .NET Core, Web API, Entity Framework Core ile **ölçeklenebilir backend** geliştirme
-- 🏛️ **Mimari:** Clean Architecture · Onion Architecture · CQRS · Repository & Unit of Work Pattern
-- 🤖 **Ek uzmanlık:** Python (Veri Bilimi, Time-Series Forecasting) · YOLOv8x + FastAPI ile bilgisayarlı görü · React
-- 🌱 Şu an derinleştiğim konular: **Distributed systems**, mesajlaşma altyapıları ve test stratejileri
-- 💬 Backend mimarisi, API tasarımı ve .NET üzerine konuşmaya her zaman açığım
+-  **Ana odak:** C#, .NET Core, Web API, Entity Framework Core ile **ölçeklenebilir backend** geliştirme
+-  **Mimari:** Clean Architecture · Onion Architecture · CQRS · Repository & Unit of Work Pattern
+-  **Ek uzmanlık:** Python (Veri Bilimi, Time-Series Forecasting) · YOLOv8x + FastAPI ile bilgisayarlı görü · React
+-  Şu an derinleştiğim konular: **Distributed systems**, mesajlaşma altyapıları ve test stratejileri
+-  Backend mimarisi, API tasarımı ve .NET üzerine konuşmaya her zaman açığım
 
 ---
 
-## 🚀 Öne Çıkan Projeler
+##  Öne Çıkan Projeler
 
 <table>
 <tr>
@@ -143,7 +143,7 @@ Yeni bir kurumsal proje üzerinde çalışıyorum. Yakında burada.
 
 ---
 
-## 📊 GitHub İstatistikleri
+##  GitHub İstatistikleri
 
 <div align="center">
 
