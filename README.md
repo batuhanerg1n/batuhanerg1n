@@ -49,7 +49,7 @@ YOLOv8x ile custom lastik-temas noktası algoritması, WebSockets üzerinden can
 
 `YOLOv8x` `FastAPI` `WebSockets` `React` `OpenCV`
 
-<a href="[https://github.com/batuhanerg1n/AKILLI-OTOPARK-REPO](https://github.com/batuhanerg1n/Akilli_Otopark_Yonlendirme)">
+<a href="https://github.com/batuhanerg1n/Akilli_Otopark_Yonlendirme">
   <img src="https://img.shields.io/badge/Repoyu%20Gör-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
@@ -63,7 +63,7 @@ Clean Architecture ile ayrıştırılmış N-Tier yapı, Repository & UoW soyutl
 
 `.NET Core` `EF Core` `Clean Architecture` `SQL Server`
 
-<a href="https://github.com/batuhanerg1n/MeetingRoomAPI">
+<a href="https://github.com/batuhanerg1n/https-github.com-batuhanerg1n-MeetingRoomAPI">
   <img src="https://img.shields.io/badge/Repoyu%20Gör-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
